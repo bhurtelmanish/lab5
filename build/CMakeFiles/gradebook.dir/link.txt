@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/gradebook.dir/app/main.cpp.o -o gradebook  libgrading_library.a 

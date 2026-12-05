@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/roster_checks.dir/tests/check.cpp.o -o roster_checks  libgrading_library.a 

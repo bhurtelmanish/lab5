@@ -1,0 +1,6 @@
+/home/ubuntu/lab5/build/CMakeFiles/grading_library.dir
+/home/ubuntu/lab5/build/CMakeFiles/gradebook.dir
+/home/ubuntu/lab5/build/CMakeFiles/roster_checks.dir
+/home/ubuntu/lab5/build/CMakeFiles/test.dir
+/home/ubuntu/lab5/build/CMakeFiles/edit_cache.dir
+/home/ubuntu/lab5/build/CMakeFiles/rebuild_cache.dir
